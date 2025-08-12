@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example",
+    "module": "UberProject-EntityService",
+    "version": "0.0.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "UberProject-EntityService-0.0.1-SNAPSHOT-plain.jar",
+          "url": "UberProject-EntityService-0.0.1-SNAPSHOT-plain.jar",
+          "size": 13788,
+          "sha512": "3dc2d8be6652cb0927f83d579b893a94f4fc613aeefed6ba26e691eb469f4d3ac91ed6a19916ba409058c6c977923023aa1919f7c8a7c9041e8099145e87a555",
+          "sha256": "7075eb2ec52836fe10f02bf9697276178cc8ad77da2c8a92076318792fd23ab5",
+          "sha1": "ccb653be4308fff1e65f2caa98b52218823db33e",
+          "md5": "83c56b5650609a7b7fa0d188e515d350"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-data-jpa"
+        },
+        {
+          "group": "org.flywaydb",
+          "module": "flyway-core"
+        },
+        {
+          "group": "org.flywaydb",
+          "module": "flyway-mysql",
+          "version": {
+            "requires": "8.4.4"
+          }
+        },
+        {
+          "group": "com.mysql",
+          "module": "mysql-connector-j"
+        }
+      ],
+      "files": [
+        {
+          "name": "UberProject-EntityService-0.0.1-SNAPSHOT-plain.jar",
+          "url": "UberProject-EntityService-0.0.1-SNAPSHOT-plain.jar",
+          "size": 13788,
+          "sha512": "3dc2d8be6652cb0927f83d579b893a94f4fc613aeefed6ba26e691eb469f4d3ac91ed6a19916ba409058c6c977923023aa1919f7c8a7c9041e8099145e87a555",
+          "sha256": "7075eb2ec52836fe10f02bf9697276178cc8ad77da2c8a92076318792fd23ab5",
+          "sha1": "ccb653be4308fff1e65f2caa98b52218823db33e",
+          "md5": "83c56b5650609a7b7fa0d188e515d350"
+        }
+      ]
+    }
+  ]
+}
