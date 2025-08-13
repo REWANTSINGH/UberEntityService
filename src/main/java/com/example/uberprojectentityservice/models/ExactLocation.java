@@ -6,12 +6,12 @@ import lombok.*;
 
 @Entity
 @Builder
+@AllArgsConstructor
+@NoArgsConstructor
 @Getter
 @Setter
-@NoArgsConstructor
-@AllArgsConstructor
 public class ExactLocation extends BaseModel {
 
-    private String latitude;
-    private String longitude;
+    private Double latitude;
+    private Double longitude;
 }

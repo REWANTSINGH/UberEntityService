@@ -7,19 +7,19 @@ import lombok.*;
 
 @Entity
 @Builder
+@AllArgsConstructor
+@NoArgsConstructor
 @Getter
 @Setter
-@NoArgsConstructor
-@AllArgsConstructor
-public class NamedLocation extends  BaseModel {
+public class NamedLocation extends BaseModel {
 
     @OneToOne
     private ExactLocation exactLocation;
 
     private String name;
-    private String zipcode;
-    private String country;
+    private String zipCode;
     private String city;
+    private String country;
     private String state;
 
 }
